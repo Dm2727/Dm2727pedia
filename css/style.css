@@ -1,8 +1,10 @@
 @font-face {
-    font-family: 'FredokaOne';
-    src: url('../fonts/FredokaOne-nRd1V') format('opentype');
+    font-family: 'Fredoka One';
+    src: url('/fonts/FredokaOne-nRd1V.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
 }
 
 body {
-    font-family: 'FredokaOne', sans-serif;
+    font-family: 'Fredoka One', sans-serif;
 }
